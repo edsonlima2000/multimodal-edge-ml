@@ -1,5 +1,7 @@
 # SENTI — Multimodal Edge-Aware Sentiment Prototype
 
+![SENTI — Multimodal Edge-Aware Sentiment Prototype social preview](artwork/social-preview.jpg)
+
 A local-first Python prototype combining facial emotion, offline speech recognition, text sentiment, and acoustic voice features.
 
 [Português](#português)
